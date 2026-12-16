@@ -59,7 +59,7 @@ style_s1_nrb_hh_sigma = {
         },
     },
     "mpl_ramp": "bone",
-    "range": [-27.21538734, 3.62868977],  # 2% - 99.9%
+    "range": [0.001, 2.3],  # 2% - 99.9%
     "needed_bands": ["hh_gamma0", "gamma0_to_beta0_ratio", "incidence_angle"],
 }
 
@@ -76,7 +76,7 @@ style_s1_nrb_hv_sigma = {
         },
     },
     "mpl_ramp": "bone",
-    "range": [-38.688, -1.09818748],  # 2% - 99.9%
+    "range": [0.0001, 0.78],  # 2% - 99.9%
     "needed_bands": ["hv_gamma0", "gamma0_to_beta0_ratio", "incidence_angle"],
 }
 
@@ -215,8 +215,8 @@ style_s1_nrb_hh_hv_sar_ice = {
 # The scale range can be adjusted based on the specific use case and the desired level of detail in the images.
 style_s1_nrb_vv = {
     "name": "vv_linear",
-    "title": "Backscatter VV (Linear)",
-    "abstract": "Backscatter VV (Linear)",
+    "title": "VV Gamma0 (Linear)",
+    "abstract": "VV Gamma0 (Linear)",
     "index_expression": "vv_gamma0",
     "mpl_ramp": "viridis",
     "range": [0.00978187, 0.16764995],
@@ -225,8 +225,8 @@ style_s1_nrb_vv = {
 # Scale range is p5 and p90 of samples across Australia.
 style_s1_nrb_vh = {
     "name": "vh_linear",
-    "title": "Backscatter VH (Linear)",
-    "abstract": "Backscatter VH (Linear)",
+    "title": "VH Gamma0 (Linear)",
+    "abstract": "VH Gamma0 (Linear)",
     "index_expression": "vh_gamma0",
     "mpl_ramp": "viridis",
     "range": [0.00096179, 0.03024042],
@@ -278,7 +278,7 @@ style_s1_nrb_vv_sigma = {
         },
     },
     "mpl_ramp": "viridis",
-    "range": [-20.09524918, -5.6233408],  # 5% - 99%
+    "range": [0.00978187, 0.16764995],
     "needed_bands": ["vv_gamma0", "gamma0_to_beta0_ratio", "incidence_angle"],
 }
 
@@ -296,7 +296,7 @@ style_s1_nrb_vh_sigma = {
         },
     },
     "mpl_ramp": "viridis",
-    "range": [-30.15318871, -11.6874733],  # 5% - 99%
+    "range": [0.00096179, 0.03024042],
     "needed_bands": ["vh_gamma0", "gamma0_to_beta0_ratio", "incidence_angle"],
 }
 
