@@ -447,6 +447,137 @@
                             "shareKeys": [
                                 "Root Group/Satellite images/Satellite images 10m - daily/Sentinel 2 satellite imagery archive"
                             ]
+                        },
+                        {
+                            "id": "SDFa46",
+                            "type": "group",
+                            "name": "DEA Normalised Radar Backscatter (Sentinel-1 IW)",
+                            "members": [
+                                {
+                                    "type": "wms",
+                                    "name": "DEA Normalised Radar Backscatter C1 (Sentinel-1 IW, VV+VH)",
+                                    "url": "https://ows.dea.ga.gov.au/",
+                                    "opacity": 1,
+                                    "layers": "ga_s1_nrb_iw_vv_vh_1",
+                                    "linkedWcsUrl": "https://ows.dea.ga.gov.au/",
+                                    "linkedWcsCoverage": "ga_s1_nrb_iw_vv_vh_1",
+                                    "chartColor": "white",
+                                    "timeFilterPropertyName": "data_available_for_dates",
+                                    "leafletUpdateInterval": 750,
+                                    "chartType": "momentPoints",
+                                    "featureInfoTemplate": {
+                                        "template": "<p><b>Time:</b> {{data.0.time}}</p><table><tr><th></th><th>Value</th><th>dB</th></tr><tr><td><b>vv_gamma0</b></td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.vv_linear}}{{/terria.formatNumber}}</td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.vv_db}}{{/terria.formatNumber}}</td></tr><tr><td><b>vh_gamma0</b></td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.vh_linear}}{{/terria.formatNumber}}</td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.vh_db}}{{/terria.formatNumber}}</td></tr></table><details style=\"margin-top: 10px;\"><summary style=\"cursor: pointer; font-weight: bold;\">Imagery available for dates</summary><div style=\"margin-top: 5px;\">{{#data_available_for_dates}}{{.}}<br/>{{/data_available_for_dates}}</div></details>",
+                                        "formats": {
+                                            "lat": {
+                                                "maximumFractionDigits": 5
+                                            },
+                                            "lon": {
+                                                "maximumFractionDigits": 5
+                                            }
+                                        }
+                                    },
+                                    "tileErrorHandlingOptions": {
+                                        "ignoreUnknownTileErrors": true
+                                    },
+                                    "dateFormat": "dd/mm/yyyy",
+                                    "tileWidth": 512,
+                                    "tileHeight": 512,
+                                    "id": "BC98b5"
+                                },
+                                {
+                                    "type": "wms",
+                                    "name": "DEA Normalised Radar Backscatter C1 (Sentinel-1 IW, VV)",
+                                    "url": "https://ows.dea.ga.gov.au/",
+                                    "opacity": 1,
+                                    "layers": "ga_s1_nrb_iw_vv_1",
+                                    "linkedWcsUrl": "https://ows.dea.ga.gov.au/",
+                                    "linkedWcsCoverage": "ga_s1_nrb_iw_vv_1",
+                                    "chartColor": "white",
+                                    "timeFilterPropertyName": "data_available_for_dates",
+                                    "leafletUpdateInterval": 750,
+                                    "chartType": "momentPoints",
+                                    "featureInfoTemplate": {
+                                        "template": "<p><b>Time:</b> {{data.0.time}}</p><table><tr><th></th><th>Value</th><th>dB</th></tr><tr><td><b>vv_gamma0</b></td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.vv_linear}}{{/terria.formatNumber}}</td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.vv_db}}{{/terria.formatNumber}}</td></tr></table><details style=\"margin-top: 10px;\"><summary style=\"cursor: pointer; font-weight: bold;\">Imagery available for dates</summary><div style=\"margin-top: 5px;\">{{#data_available_for_dates}}{{.}}<br/>{{/data_available_for_dates}}</div></details>",
+                                        "formats": {
+                                            "lat": {
+                                                "maximumFractionDigits": 5
+                                            },
+                                            "lon": {
+                                                "maximumFractionDigits": 5
+                                            }
+                                        }
+                                    },
+                                    "tileErrorHandlingOptions": {
+                                        "ignoreUnknownTileErrors": true
+                                    },
+                                    "dateFormat": "dd/mm/yyyy",
+                                    "tileWidth": 512,
+                                    "tileHeight": 512,
+                                    "id": "BC98b6"
+                                },
+                                {
+                                    "type": "wms",
+                                    "name": "DEA Normalised Radar Backscatter C1 (Sentinel-1 IW, HH+HV)",
+                                    "url": "https://ows.dea.ga.gov.au/",
+                                    "opacity": 1,
+                                    "layers": "ga_s1_nrb_iw_hh_hv_1",
+                                    "linkedWcsUrl": "https://ows.dea.ga.gov.au/",
+                                    "linkedWcsCoverage": "ga_s1_nrb_iw_hh_hv_1",
+                                    "chartColor": "white",
+                                    "timeFilterPropertyName": "data_available_for_dates",
+                                    "leafletUpdateInterval": 750,
+                                    "chartType": "momentPoints",
+                                    "featureInfoTemplate": {
+                                        "template": "<p><b>Time:</b> {{data.0.time}}</p><table><tr><th></th><th>Value</th><th>dB</th></tr><tr><td><b>hh_gamma0</b></td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.hh_linear}}{{/terria.formatNumber}}</td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.hh_db}}{{/terria.formatNumber}}</td></tr><tr><td><b>hv_gamma0</b></td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.hv_linear}}{{/terria.formatNumber}}</td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.hv_db}}{{/terria.formatNumber}}</td></tr></table><details style=\"margin-top: 10px;\"><summary style=\"cursor: pointer; font-weight: bold;\">Imagery available for dates</summary><div style=\"margin-top: 5px;\">{{#data_available_for_dates}}{{.}}<br/>{{/data_available_for_dates}}</div></details>",
+                                        "formats": {
+                                            "lat": {
+                                                "maximumFractionDigits": 5
+                                            },
+                                            "lon": {
+                                                "maximumFractionDigits": 5
+                                            }
+                                        }
+                                    },
+                                    "tileErrorHandlingOptions": {
+                                        "ignoreUnknownTileErrors": true
+                                    },
+                                    "dateFormat": "dd/mm/yyyy' (UTC)'",
+                                    "tileWidth": 512,
+                                    "tileHeight": 512,
+                                    "id": "BC98b7"
+                                },
+                                {
+                                    "type": "wms",
+                                    "name": "DEA Normalised Radar Backscatter C1 (Sentinel-1 IW, HH)",
+                                    "url": "https://ows.dea.ga.gov.au/",
+                                    "opacity": 1,
+                                    "layers": "ga_s1_nrb_iw_hh_1",
+                                    "linkedWcsUrl": "https://ows.dea.ga.gov.au/",
+                                    "linkedWcsCoverage": "ga_s1_nrb_iw_hh_1",
+                                    "chartColor": "white",
+                                    "timeFilterPropertyName": "data_available_for_dates",
+                                    "leafletUpdateInterval": 750,
+                                    "chartType": "momentPoints",
+                                    "featureInfoTemplate": {
+                                        "template": "<p><b>Time:</b> {{data.0.time}}</p><table><tr><th></th><th>Value</th><th>dB</th></tr><tr><td><b>hh_gamma0</b></td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.hh_linear}}{{/terria.formatNumber}}</td><td>{{#terria.formatNumber}}{maximumFractionDigits:5}{{data.0.band_derived.hh_db}}{{/terria.formatNumber}}</td></tr></table><details style=\"margin-top: 10px;\"><summary style=\"cursor: pointer; font-weight: bold;\">Imagery available for dates</summary><div style=\"margin-top: 5px;\">{{#data_available_for_dates}}{{.}}<br/>{{/data_available_for_dates}}</div></details>",
+                                        "formats": {
+                                            "lat": {
+                                                "maximumFractionDigits": 5
+                                            },
+                                            "lon": {
+                                                "maximumFractionDigits": 5
+                                            }
+                                        }
+                                    },
+                                    "tileErrorHandlingOptions": {
+                                        "ignoreUnknownTileErrors": true
+                                    },
+                                    "dateFormat": "dd/mm/yyyy' (UTC)'",
+                                    "tileWidth": 512,
+                                    "tileHeight": 512,
+                                    "id": "BC98b8"
+                                }
+                            ]
                         }
                     ],
                     "shareKeys": ["Root Group/Satellite images", "Root Group/Satellite data", "Root Group/Baseline satellite data"]
